@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#610a16">
+  <meta name="description" content="Abre el Catálogo Regalo Alma. Una revista de Navidad con 19 fichas de juguetes para preparar la carta de Alma.">
+  <meta property="og:title" content="Catálogo Regalo Alma · Navidad 2026">
+  <meta property="og:description" content="Abre la revista, elige tus regalos y comparte tu carta de Navidad.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="imagenes/portada.webp">
+  <title>Catálogo Regalo Alma · Navidad 2026</title>
+  <link rel="icon" href="imagenes/regalo.svg">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+    <symbol id="i-present" viewBox="0 0 40 40">
+      <path d="M5 15h30v7H5zM8 22v15h24V22M18 15v22m4-22v22M20 15C19 7 11 2 9 7c-2 5 5 8 11 8 1-8 9-13 11-8 2 5-5 8-11 8Z"/>
+      <path d="m3 6 .5 2L5 9l-1.5.5L3 12l-.5-2.5L1 9l1.5-1ZM35 1l.6 2.4L38 4l-2.4.7L35 7l-.7-2.3L32 4l2.3-.6Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-index" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/>
+      <rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.5 5.4a5.6 5.6 0 0 0-8 .1L12 6l-.5-.5a5.6 5.6 0 0 0-8-.1c-2.2 2.3-2.1 6 .5 8.6l8 7 8-7c2.6-2.6 2.7-6.3.5-8.6Z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H4a1 1 0 0 0-1 1v9a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 21 20v-9a1 1 0 0 0-1-1h-1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="2.5"/></symbol>
+    <symbol id="i-carta" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7M3 18l6-6m6 0 6 6"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.3 17.1a10 10 0 1 1 3.8 3.6L2 22l1.3-4.9Z"/><path d="M8.4 6.7h.85c.38 0 .53.28.7.71l.97 2.27c.13.34.04.6-.13.83l-.85 1.07c-.16.16-.16.34-.05.51a8.86 8.86 0 0 0 3.94 3.28c.21.1.4.05.54-.1l1.12-1.42c.18-.2.38-.24.68-.12l2.32 1.11c.31.15.39.27.36.55-.08 1.39-.68 2.08-2 2.51-1.21.38-3.18-.25-5.06-1.45-2.37-1.54-4.92-4.54-5.02-6.64-.07-1.32.91-3.09 1.63-3.11Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 4.5 7.5 7.5L9 19.5"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 4.5-7.5 7.5 7.5 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M2 12h20m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6M7.5 10.5h6M10.5 7.5v6"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0C13.1 9 14 10.4 24 12c-10 1.6-10.9 3-12 12C10.7 15 10 13.6 0 12c10-1.6 10.7-3 12-12Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 3.8 2 4.6v14C5 17.8 9 18 12 20c3-2 7-2.2 10-1.4v-14C19 3.8 15 4 12 6Zm0 0v14"/></symbol>
+  </svg>
+
+  <div id="luces" aria-hidden="true"></div>
+  <main id="revista" class="portada">
+    <header>
+      <h1>
+        <button id="inicio" aria-label="Catálogo Regalo Alma. Volver a la portada" title="Volver a la portada">
+          <svg class="icon"><use href="#i-present"/></svg>
+          <span>Regalo <em>Alma</em></span>
+        </button>
+      </h1>
+      <nav aria-label="Herramientas">
+        <button id="indice" aria-label="Índice" title="Índice de regalos">
+          <svg class="icon"><use href="#i-index"/></svg><span>Índice</span>
+        </button>
+        <button id="favoritos" aria-label="Favoritos" title="Ver favoritos">
+          <svg class="icon"><use href="#i-heart"/></svg><span>Favoritos</span><strong id="cuenta" hidden></strong>
+        </button>
+        <button id="compartir" aria-label="Compartir" title="Compartir">
+          <svg class="icon"><use href="#i-share"/></svg><span>Compartir</span>
+        </button>
+      </nav>
+    </header>
+
+    <section id="escena" aria-label="Revista de Navidad" aria-roledescription="libro">
+      <div id="visor">
+        <div id="libro">
+          <div id="izquierda" class="lado izq"></div>
+          <div id="derecha" class="lado der"></div>
+        </div>
+      </div>
+      <noscript>Activa JavaScript para hojear la revista.</noscript>
+    </section>
+
+    <footer>
+      <button id="anterior" class="pasar" aria-label="Página anterior" title="Anterior (←)" disabled>
+        <svg class="icon"><use href="#i-prev"/></svg>
+      </button>
+      <div id="invitacion">
+        <button id="abrir" class="principal">Abrir catálogo <svg class="icon"><use href="#i-arrow"/></svg></button>
+        <div class="ornamento"><svg class="icon"><use href="#i-star"/></svg><span id="cantidad">19 fichas</span><svg class="icon"><use href="#i-star"/></svg></div>
+      </div>
+      <div id="navegar" hidden>
+        <div class="atajos"><button id="posicion" title="Ir al índice"></button><button id="irCarta" title="Ir a la última hoja"><svg class="icon"><use href="#i-carta"/></svg>Mi carta</button></div>
+        <input id="progreso" type="range" min="0" max="19" value="0" step="1" aria-label="Ir a otra página">
+      </div>
+      <button id="siguiente" class="pasar" aria-label="Página siguiente" title="Siguiente (→)">
+        <svg class="icon"><use href="#i-next"/></svg>
+      </button>
+    </footer>
+  </main>
+  <div id="lectura" role="status" class="sr"></div>
+
+  <dialog id="galeria" class="papel" aria-labelledby="nombreGaleria">
+    <div class="cabecera">
+      <h2 id="nombreGaleria">Índice</h2>
+      <button class="cerrar redondo" aria-label="Cerrar" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="pestanas">
+      <button id="todos" aria-pressed="true">Todos</button>
+      <button id="guardados" aria-pressed="false">Favoritos</button>
+    </div>
+    <div id="miniaturas"></div>
+    <div id="accesos"><button data-ir="1"><svg class="icon"><use href="#i-book"/></svg>Cómo funciona</button><button class="ultima"><svg class="icon"><use href="#i-carta"/></svg>Mi carta</button></div>
+    <div id="vacio" hidden>
+      <svg class="icon"><use href="#i-heart"/></svg>
+      <h3>Aún no hay favoritos</h3>
+      <p>Pulsa «Lo quiero» en un juguete para guardarlo aquí.</p>
+      <button class="accion" id="explorar">Ver los regalos</button>
+    </div>
+    <div id="pieGaleria" hidden>
+      <small id="notaFavoritos">Solo se guardan en este navegador.</small>
+      <button id="enviarFavoritos" class="accion">Ver mi carta <svg class="icon"><use href="#i-carta"/></svg></button>
+    </div>
+  </dialog>
+
+  <dialog id="ampliacion" aria-labelledby="nombreZoom">
+    <div class="cabecera">
+      <h2 id="nombreZoom"></h2>
+      <button class="cerrar redondo" autofocus aria-label="Cerrar ampliación"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="ventanaFoto">
+      <img id="foto" draggable="false" alt="">
+    </div>
+    <div class="controlesZoom">
+      <button id="fotoAnterior" class="redondo" aria-label="Imagen anterior"><svg class="icon"><use href="#i-prev"/></svg></button>
+      <button id="menos" class="redondo" aria-label="Reducir"><svg class="icon"><use href="#i-minus"/></svg></button>
+      <button id="escala" title="Restablecer tamaño">100 %</button>
+      <button id="mas" class="redondo" aria-label="Ampliar"><svg class="icon"><use href="#i-plus"/></svg></button>
+      <button id="fotoSiguiente" class="redondo" aria-label="Imagen siguiente"><svg class="icon"><use href="#i-next"/></svg></button>
+    </div>
+    <div id="detalle"></div>
+  </dialog>
+
+  <dialog id="envio" class="papel" aria-labelledby="nombreEnvio">
+    <div class="cabecera">
+      <h2 id="nombreEnvio">Compartir</h2>
+      <button class="cerrar redondo" autofocus aria-label="Cerrar"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <label for="seleccion">Quiero compartir</label>
+    <select id="seleccion"></select>
+    <p id="notaEnvio"></p>
+    <textarea id="mensaje" aria-label="Contenido para compartir" rows="4" readonly></textarea>
+    <div class="acciones">
+      <button id="copiar" class="accion"><svg class="icon"><use href="#i-copy"/></svg> <span>Copiar</span></button>
+      <button id="enviar" class="accion" hidden><svg class="icon"><use href="#i-share"/></svg> Compartir</button>
+    </div>
+    <a class="whatsapp" id="enviarWA" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#i-wa"/></svg>Compartir por WhatsApp</a>
+    <div id="estadoEnvio" role="status"></div>
+  </dialog>
+  <script src="regalos.js"></script>
+  <script src="revista.js"></script>
+</body>
+</html>
